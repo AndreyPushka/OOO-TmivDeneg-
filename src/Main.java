@@ -4,6 +4,7 @@ import java.util.Scanner;
 
 public class Main {
     // Добавлено в основной ветке - улучшения
+    // Добавлено в конфликтной ветке - новая функциональность
     private static List<Employee> employees = new ArrayList<>();
     private static List<Project> projects = new ArrayList<>();
     private static List<Task> tasks = new ArrayList<>();
