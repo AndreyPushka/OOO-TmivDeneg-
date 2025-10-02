@@ -3,6 +3,7 @@ import java.util.List;
 import java.util.Scanner;
 
 public class Main {
+    // Добавлено в основной ветке - улучшения
     private static List<Employee> employees = new ArrayList<>();
     private static List<Project> projects = new ArrayList<>();
     private static List<Task> tasks = new ArrayList<>();
